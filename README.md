@@ -1,4 +1,4 @@
-# Instalation
+# Installation
 
 the program works on python  v3.11.7
 It can work on v3.12 but there maybe problems with package installation.
